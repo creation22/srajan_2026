@@ -23,6 +23,8 @@ export type Wallpaper =
 export type Chapter = {
   number: number;
   title: string;
+  // the day it was written, YYYY-MM-DD. the index shows this in front of the title
+  date: string;
   text: string;
   // pictures for this chapter's first pages; later pages use the shared list
   wallpapers?: Wallpaper[];
@@ -64,6 +66,7 @@ export const book: Book = {
     {
       number: 1,
       title: "87 days",
+      date: "2026-10-05",
       wallpapers: [
         {
           src: "/book/chapter-one.webp",
@@ -125,6 +128,7 @@ and honestly, i am incredibly grateful to God for all of this. for the work, for
     {
       number: 2,
       title: "the grind",
+      date: "2026-10-09",
       wallpapers: [
         {
           src: "/book/chapter-two.png",
@@ -159,6 +163,52 @@ for the last few days my back has been in severe pain. it is an ordinary problem
 so this is the right time to join the gym. not as a reward for later, and not as something i will get to once the work calms down. the work is not going to calm down. health is not a break from the grind. it is the only reason the grind can last. if i want the next five years, i have to be a person who can still stand up for them.
 
 the day with nothing to do is not coming. i don't think i want it anymore. i want the days to pass quickly because the work means something, and i want to still be healthy enough, when those five years are over, to give time to the people i love.
+`,
+    },
+    {
+      number: 3,
+      title: "38 days",
+      date: "2026-11-23",
+      text: `
+there are 38 days left before 2027.
+
+the year went well. i have a good job, a team i like, and work that is hard in the way i asked for it to be hard. it is stressful and hectic and most of my attention goes to it. that was the point. for a long time i wanted two or three years inside a high growth startup, somewhere i could contribute a lot and watch a company grow from the inside. that is pretty much what i manifested, and i got it.
+
+and now there is this new urge. start a saas on the side.
+
+i don't think i'm going to.
+
+i want to be honest about why, because "not right now" is the sentence people use when they are scared, and i don't want to hide behind it.
+
+i am 22. i know a lot of software engineering in the broad sense. i can build most things, i can read most things, i can hold a system in my head. what i don't have is depth. there is no narrow place where i am one of the people you call. in the market as it is now, i think that is the thing that matters. breadth gets you hired. depth makes you hard to replace.
+
+and a saas is not a side thing. when you start one you are quietly expecting it to grow fast, and growth takes a product, and then it takes marketing, and then it takes the hundred small unglamorous weeks after that. no real success comes without going all in on something. i don't believe i can carry two of those at once. the hours i have outside the job are the only hours i get to become a better engineer with, and i am not willing to spend them twice.
+
+i do have three or four ideas. i've looked at them honestly. they would probably make some money. i don't think i could scale any of them.
+
+i think there are only two advantages worth starting on.
+
+the first is distribution. you already have the audience. the launch post lands because people were waiting for you, not because an algorithm was kind on a tuesday.
+
+the second is depth. the product cannot be copied in an afternoon, because not everyone can build it. the hard part is the part you know and they don't.
+
+i have neither yet. and i don't want to build another saas that anyone could rebuild in a day. i don't want to be the indie hacker who ships someone else's idea in a new color, markets it well, and settles at one or two thousand a month. that is a fine life. it is just not the one i am aiming at, and if i start there i think i stay there.
+
+so this is not the season for it. the next six or seven months go into getting actually good. that knowledge compounds over years. a product built on a weak foundation does not.
+
+---
+
+the honest problem is not the plan. the plan is fine. the problem is that i am not finding the time.
+
+almost everything i have goes into the job. the hours outside it are smaller than i want to admit, and most weeks the learning i promised myself does not happen. so the real work of the next few months is not choosing between a saas and a skill. it is managing my time well enough that the thing i chose actually gets any of it.
+
+and i think i need a little more faith in myself. things have turned out in my favor before, repeatedly, usually after a stretch where i could not see how they would. if i lost my job tomorrow, i am fairly sure that within a year i would be somewhere better than this, and be a better person than i am now. i am going to be fine. that is not optimism. it is just the pattern so far.
+
+so the goal for the next year is the place i am already at. the team is great and i genuinely like them. i want to take on more, own more, and keep becoming a core part of it, which i think i mostly already am. i want to pick up the heavier, less comfortable areas. payment processing. the systems where being wrong actually costs something. those teach you the most, and they are the ones the fewest people want.
+
+and on the side, not a product. depth. system design and applied ai, properly, and the room to explore things that don't have an outcome attached yet.
+
+38 days left in the year. the saas can wait. it will be a better one when i build it.
 `,
     },
   ],

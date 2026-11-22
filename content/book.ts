@@ -169,6 +169,12 @@ the day with nothing to do is not coming. i don't think i want it anymore. i wan
       number: 3,
       title: "38 days",
       date: "2026-11-23",
+      wallpapers: [
+        {
+          src: "/book/chapter-three.webp",
+          alt: "head down at the laptop while everyone else is waiting on you to come out",
+        },
+      ],
       text: `
 there are 38 days left before 2027.
 

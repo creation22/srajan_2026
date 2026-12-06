@@ -41,6 +41,7 @@ const details = [
       },
       { label: "leetcode", href: "https://leetcode.com/creation22" },
       { label: "cv", href: "/cv" },
+      { label: "setup", href: "/setup" },
       { label: "instagram", href: "https://www.instagram.com/srajangupta.x/" },
     ],
   },

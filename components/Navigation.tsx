@@ -10,6 +10,7 @@ export default function Navigation() {
     pathname === "/" ||
     pathname.startsWith("/cv") ||
     pathname.startsWith("/stuff") ||
+    pathname.startsWith("/setup") ||
     pathname.startsWith("/thoughts") ||
     pathname.startsWith("/reflection")
   ) {
@@ -21,6 +22,7 @@ export default function Navigation() {
     { href: "/stuff", label: "stuff i've built" },
     { href: "/reflection", label: "reflection" },
     { href: "/things", label: "???" },
+    { href: "/setup", label: "setup" },
     { href: "/cv", label: "cv" },
   ];
 
